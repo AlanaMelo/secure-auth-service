@@ -1,0 +1,45 @@
+# 🔐 Secrets (NUNCA versionar isso)
+.env
+.env.*
+*.env
+
+# 🐍 Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 📦 Virtual environment
+venv/
+.env/
+.venv/
+
+# 🧪 Test / coverage
+.coverage
+htmlcov/
+.pytest_cache/
+
+# 🧰 IDEs
+.idea/
+.vscode/
+
+# 🗄️ Database
+*.db
+*.sqlite3
+
+# 📁 Logs
+*.log
+
+# 🧾 OS files
+.DS_Store
+Thumbs.db
+
+# 📦 Build / dist
+build/
+dist/
+*.egg-info/
+
+# 🔑 Security tokens (extra cuidado)
+*.pem
+*.key
+*.crt
